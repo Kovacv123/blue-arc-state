@@ -1,6 +1,7 @@
 {
   "time": "17:43",
-  "weekly": 53,
+  "weekly": 84,
+  "label": "FABLE",
   "reset": "Sun 00:00",
   "chats": [
     {"id": "5a8eba65", "title": "E-ink display",                  "state": "done"},
