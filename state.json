@@ -1,13 +1,13 @@
 {
-  "time": "17:43",
-  "weekly": 84,
-  "label": "FABLE",
+  "time": "12:54",
+  "weekly": 24,
+  "label": "WEEK",
   "reset": "Sun 00:00",
   "chats": [
-    {"id": "5a8eba65", "title": "E-ink display",                  "state": "done"},
-    {"id": "e2955b83", "title": "BTC strategy research and fees", "state": "done"},
-    {"id": "13f912d0", "title": "AI crypto trading tools",        "state": "idle"},
-    {"id": "7601bb7d", "title": "3D lidar mount STEP",            "state": "idle"},
-    {"id": "f158b804", "title": "Polymarket exploits and profit", "state": "idle"}
+    {"id": "e2955b83", "title": "BTC strategy research and fees",   "state": "done"},
+    {"id": "670fcf11", "title": "Business location options Serbia", "state": "done"},
+    {"id": "7601bb7d", "title": "3D lidar mount STEP",              "state": "idle"},
+    {"id": "5a8eba65", "title": "E-ink display",                    "state": "idle"},
+    {"id": "13f912d0", "title": "AI crypto trading tools",          "state": "idle"}
   ]
 }
